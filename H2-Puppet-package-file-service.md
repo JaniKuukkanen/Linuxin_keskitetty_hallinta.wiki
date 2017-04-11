@@ -13,7 +13,7 @@ Vaihdoin VirtualBoxiin tässä kotitehtävässä, joten asensin puppetin ja loin
 
 Luotuani hakemistot, tein taas init.pp tiedoston, jonne kirjoitin seuraavan koodin 
 
-`class test {
+`class hello {
 
         exec { 'apt-update':
         command => '/usr/bin/apt-get update'
