@@ -45,8 +45,8 @@ Monta tuntia asiaa tutkittuani en löytänyt tälle mitään korjausta, tarkisti
 
 ## Lähteet
 
-http://terokarvinen.com/2017/aikataulu-%e2%80%93-linuxin-keskitetty-hallinta-%e2%80%93-ict4tn011-11-%e2%80%93-loppukevat-2017-p2
-http://terokarvinen.com/2013/hello-puppet-revisited-%E2%80%93-on-ubuntu-12-04-lts
-https://docs.puppet.com/puppet/latest/lang_relationships.html#packagefileservice
-https://janikuukkanen.wordpress.com/2017/04/04/linuxin-keskitetty-hallinta-h1-puppet-moduli/
-https://www.digitalocean.com/community/tutorials/getting-started-with-puppet-code-manifests-and-modules
+* http://terokarvinen.com/2017/aikataulu-%e2%80%93-linuxin-keskitetty-hallinta-%e2%80%93-ict4tn011-11-%e2%80%93-loppukevat-2017-p2
+* http://terokarvinen.com/2013/hello-puppet-revisited-%E2%80%93-on-ubuntu-12-04-lts
+* https://docs.puppet.com/puppet/latest/lang_relationships.html#packagefileservice
+* https://janikuukkanen.wordpress.com/2017/04/04/linuxin-keskitetty-hallinta-h1-puppet-moduli/
+* https://www.digitalocean.com/community/tutorials/getting-started-with-puppet-code-manifests-and-modules
