@@ -33,7 +33,7 @@ Luotuani hakemistot, tein taas init.pp tiedoston, jonne kirjoitin seuraavan kood
 	}
 }`
 
-Päädyin siis jatkamaan aikaisemmin toimivaksi huomaamallani modulilla, johon lisäsin service ja file osat. Service kohta käynnistää apache2 ohjelman, jos se ei ole vielä päällä ja file luo sisältöä home.html tiedostoon. 
+Päädyin siis jatkamaan aikaisemmin toimivaksi huomaamallani modulilla, johon lisäsin service ja file osat. Service kohta käynnistää apache2 ohjelman, jos se ei ole vielä päällä ja file luo tiedoston (jos sitä ei vielä ole olemassa) ja sisältöä home.html tiedostoon. 
 Seuraavaksi kokeilin toimiiko tämä moduli ja se tapahtui komennolla `sudo puppet apply --modulepath modules/ -e 'class {"hello":}'`, tällä kertaa sain vain seuraavan error viestin:
 
 `Error: Puppet::Parser::AST::Resource failed with error ArgumentError: Could not find declared class hello at line 1 on node jani-virtualbox.pp.htv.fi
